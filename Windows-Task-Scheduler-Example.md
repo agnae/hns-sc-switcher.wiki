@@ -26,5 +26,6 @@ This example is just for how to switch the miners specified in appsettings.json 
 
 ![hnssc_5output](https://user-images.githubusercontent.com/4912057/210184497-187a4194-272f-4c49-b512-2dd2cd271a25.jpeg)
 
+Repeat by adding another task for switching back.
 
 
